@@ -3,7 +3,7 @@
 
 package:
   name: r-tsp
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a92ee21bceddde2bfcebebf6858bc899d2bc2ef6ff0d830b209b996c4b1bfdd4
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
